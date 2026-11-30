@@ -491,5 +491,19 @@
   "creator": "Unknown artist",
   "licence_url": "https://commons.wikimedia.org/wiki/File:Georges_de_Lydda.jpg",
   "pixel_diff": 7.2
+ },
+ "/images/saints/st-patrick.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-patrick.jpg",
+  "old_px": "167x360",
+  "new_px": "1275x2746",
+  "bytes": 3317389,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Our_Lady's_Island_Church_of_the_Assumption_East_Aisle_Window_Saint_Patrick_2010_09_26.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Our_Lady%27s_Island_Church_of_the_Assumption_East_Aisle_Window_Saint_Patrick_2010_09_26.jpg",
+  "title": "File:Our Lady's Island Church of the Assumption East Aisle Window Saint Patrick 2010 09 26.jpg",
+  "licence": "CC BY-SA 4.0",
+  "creator": "Andreas F. Borchert",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "pixel_diff": 14.7
  }
 }
