@@ -10,7 +10,8 @@
   "title": "File:Jheronimus Bosch - Saint Christopher - Google Art ProjectFXD (Cropped).jpg",
   "licence": "Public domain",
   "creator": "Hieronymus Bosch",
-  "pixel_diff": 6.9
+  "pixel_diff": 6.9,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_-_Saint_Christopher_-_Google_Art_ProjectFXD_(Cropped).jpg"
  },
  "/images/saints/st-james.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-james.jpg",
@@ -23,7 +24,8 @@
   "title": "File:Peter Paul Rubens - St James the Apostle - WGA20192.jpg",
   "licence": "Public domain",
   "creator": "Peter Paul Rubens",
-  "pixel_diff": 2.7
+  "pixel_diff": 2.7,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_St_James_the_Apostle_-_WGA20192.jpg"
  },
  "/images/saints/st-john-evangelist.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-john-evangelist.jpg",
@@ -36,7 +38,8 @@
   "title": "File:Rubens apostel johannes grt.jpg",
   "licence": "Public domain",
   "creator": "Peter Paul Rubens",
-  "pixel_diff": 3.3
+  "pixel_diff": 3.3,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Rubens_apostel_johannes_grt.jpg"
  },
  "/images/saints/st-martin-porres.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-martin-porres.jpg",
@@ -49,7 +52,8 @@
   "title": "File:St. Martin de Porres.jpg",
   "licence": "CC0",
   "creator": "Levapk",
-  "pixel_diff": 2.9
+  "pixel_diff": 2.9,
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
  },
  "/images/saints/st-lawrence.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-lawrence.jpg",
@@ -62,7 +66,8 @@
   "title": "File:Fra Angelico - St Lawrence on Trial (detail) - WGA00597.jpg",
   "licence": "Public domain",
   "creator": "Fra Angelico",
-  "pixel_diff": 11.8
+  "pixel_diff": 11.8,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_St_Lawrence_on_Trial_(detail)_-_WGA00597.jpg"
  },
  "/images/saints/st-stephen.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-stephen.jpg",
@@ -75,7 +80,8 @@
   "title": "File:Saint Stephen (Carlo Crivelli).jpg",
   "licence": "Public domain",
   "creator": "Carlo Crivelli",
-  "pixel_diff": 5.6
+  "pixel_diff": 5.6,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Saint_Stephen_(Carlo_Crivelli).jpg"
  },
  "/images/saints/st-augustine.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-augustine.jpg",
@@ -87,8 +93,9 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Augustine_of_Hippo.jpg",
   "title": "File:Augustine of Hippo.jpg",
   "licence": "Public domain",
-  "creator": "Unknown engraver, from The Hundred Greatest Men (D. Appleton & Company, New York, 1885)",
-  "pixel_diff": 9.1
+  "creator": "Unknown artist",
+  "pixel_diff": 9.1,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Augustine_of_Hippo.jpg"
  },
  "/images/galleries/champion.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/galleries/champion.jpg",
@@ -101,7 +108,8 @@
   "title": "File:The National Shrine of Our Lady of Champion.jpg",
   "licence": "CC BY 4.0",
   "creator": "Jpbri4444",
-  "pixel_diff": 12.1
+  "pixel_diff": 12.1,
+  "licence_url": "https://creativecommons.org/licenses/by/4.0"
  },
  "/images/galleries/places/notre-dame-paris/006.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/galleries/places/notre-dame-paris/006.jpg",
@@ -109,12 +117,13 @@
   "new_px": "4096x3072",
   "bytes": 6246359,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Cath\u00e9drale_Notre-Dame_de_Paris_en_2026_07.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Cathédrale_Notre-Dame_de_Paris_en_2026_07.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Cath%C3%A9drale_Notre-Dame_de_Paris_en_2026_07.jpg",
-  "title": "File:Cath\u00e9drale Notre-Dame de Paris en 2026 07.jpg",
+  "title": "File:Cathédrale Notre-Dame de Paris en 2026 07.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Gargarapalvin",
-  "pixel_diff": 14.5
+  "pixel_diff": 14.5,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "/images/jesus-life/04.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/jesus-life/04.jpg",
@@ -127,7 +136,8 @@
   "title": "File:Giotto - Scrovegni - -19- - Presentation at the Temple.jpg",
   "licence": "Public domain",
   "creator": "Giotto",
-  "pixel_diff": 8.0
+  "pixel_diff": 8.0,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-19-_-_Presentation_at_the_Temple.jpg"
  },
  "/images/jesus-life/02.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/jesus-life/02.jpg",
@@ -140,7 +150,8 @@
   "title": "File:Giotto - Scrovegni - -16- - Visitation.jpg",
   "licence": "Public domain",
   "creator": "Giotto",
-  "pixel_diff": 7.2
+  "pixel_diff": 7.2,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-16-_-_Visitation.jpg"
  },
  "/images/jesus-life/12.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/jesus-life/12.jpg",
@@ -153,7 +164,8 @@
   "title": "File:Giotto - Scrovegni - -26- - Entry into Jerusalem.jpg",
   "licence": "Public domain",
   "creator": "Giotto",
-  "pixel_diff": 11.1
+  "pixel_diff": 11.1,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-26-_-_Entry_into_Jerusalem.jpg"
  },
  "/images/jesus-life/14.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/jesus-life/14.jpg",
@@ -166,7 +178,8 @@
   "title": "File:El Greco - The Agony in the Garden - WGA10484.jpg",
   "licence": "Public domain",
   "creator": "El Greco",
-  "pixel_diff": 7.6
+  "pixel_diff": 7.6,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Agony_in_the_Garden_-_WGA10484.jpg"
  },
  "/images/statues/sacre-coeur-silver.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/statues/sacre-coeur-silver.jpg",
@@ -179,7 +192,8 @@
   "title": "File:Sacre Coeur cor Jesu-DSC 1455w.jpg",
   "licence": "CC BY-SA 3.0",
   "creator": "P e z i",
-  "pixel_diff": 11.1
+  "pixel_diff": 11.1,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "/images/statues/concordia.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/statues/concordia.jpg",
@@ -192,7 +206,8 @@
   "title": "File:Cristo de la Concordia, Cbba.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Parallelepiped09",
-  "pixel_diff": 7.8
+  "pixel_diff": 7.8,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "/images/statues/cristo-rei.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/statues/cristo-rei.jpg",
@@ -205,7 +220,8 @@
   "title": "File:Cristo Rei, Lisboa, Portugal, 2012-05-12, DD 02.JPG",
   "licence": "CC BY-SA 3.0",
   "creator": "Diego Delso",
-  "pixel_diff": 2.8
+  "pixel_diff": 2.8,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "/images/signs/chiquinquira.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/chiquinquira.jpg",
@@ -213,12 +229,13 @@
   "new_px": "2048x1512",
   "bytes": 1307717,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Bas\u00edlica_de_Nuestra_Se\u00f1ora_del_Rosario_de_Chiquinquir\u00e1_(1).jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Basílica_de_Nuestra_Señora_del_Rosario_de_Chiquinquirá_(1).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Rosario_de_Chiquinquir%C3%A1_%281%29.jpg",
-  "title": "File:Bas\u00edlica de Nuestra Se\u00f1ora del Rosario de Chiquinquir\u00e1 (1).jpg",
+  "title": "File:Basílica de Nuestra Señora del Rosario de Chiquinquirá (1).jpg",
   "licence": "CC BY-SA 3.0",
   "creator": "Javadumper",
-  "pixel_diff": 4.2
+  "pixel_diff": 4.2,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "/images/signs/krakow-corpus.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/krakow-corpus.jpg",
@@ -231,7 +248,8 @@
   "title": "File:Krakow - Kazimierz IMG 7507 Basilica Corpus Christi.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Bjoertvedt",
-  "pixel_diff": 11.6
+  "pixel_diff": 11.6,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "/images/signs/monte-gargano-doors.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/monte-gargano-doors.jpg",
@@ -243,8 +261,9 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Photo_Bronze_door_of_the_sanctuary_of_San_Michele_Arcangelo_in_Monte_Sant%27Angelo_1930_-_Touring_Club_Italiano_s.05921-01.jpg",
   "title": "File:Photo Bronze door of the sanctuary of San Michele Arcangelo in Monte Sant'Angelo 1930 - Touring Club Italiano s.05921-01.jpg",
   "licence": "CC BY-SA 4.0",
-  "creator": "\nUnknown authorUnknown author",
-  "pixel_diff": 5.5
+  "creator": "Unknown artist",
+  "pixel_diff": 5.5,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "/images/signs/san-mauro.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/san-mauro.jpg",
@@ -257,7 +276,8 @@
   "title": "File:San Mauro la Bruca - Chiesa di San Nazario - 2023-09-08 23-05-02 001.JPG",
   "licence": "CC BY-SA 4.0",
   "creator": "Aniello Bizzoco",
-  "pixel_diff": 4.2
+  "pixel_diff": 4.2,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "/images/signs/volterra-host.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/volterra-host.jpg",
@@ -270,7 +290,8 @@
   "title": "File:Bell tower of the church of San Francesco, Volterra, 2003.jpg",
   "licence": "CC0",
   "creator": "DimiTalen",
-  "pixel_diff": 6.5
+  "pixel_diff": 6.5,
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
  },
  "/images/popes/paul-vi.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/paul-vi.jpg",
@@ -282,8 +303,9 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Paul_VI.jpg",
   "title": "File:Paul VI.jpg",
   "licence": "Public domain",
-  "creator": "Linh m\u1ee5c Ph\u1ea1m B\u00e1 \u0110\u01b0\u01a1ng, T\u00f2a gi\u00e1m m\u1ee5c M\u1ef9 Tho",
-  "pixel_diff": 3.9
+  "creator": "Linh mục Phạm Bá Đương, Tòa giám mục Mỹ Tho",
+  "pixel_diff": 3.9,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Paul_VI.jpg"
  },
  "/images/popes/hilarius.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/hilarius.jpg",
@@ -296,7 +318,8 @@
   "title": "File:Nuremberg chronicles - Hilarius, Pope (CXXXVIv).jpg",
   "licence": "Public domain",
   "creator": "Hartmann Schedel",
-  "pixel_diff": 14.7
+  "pixel_diff": 14.7,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Hilarius,_Pope_(CXXXVIv).jpg"
  },
  "/images/popes/victor-ii.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/victor-ii.jpg",
@@ -304,12 +327,13 @@
   "new_px": "881x1134",
   "bytes": 1029882,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichst\u00e4tt,_als_Victor_II_Papst_(cropped).JPG",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichstätt,_als_Victor_II_Papst_(cropped).JPG",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Gebhard_I_Bischof_von_Eichst%C3%A4tt%2C_als_Victor_II_Papst_%28cropped%29.JPG",
-  "title": "File:Gebhard I Bischof von Eichst\u00e4tt, als Victor II Papst (cropped).JPG",
+  "title": "File:Gebhard I Bischof von Eichstätt, als Victor II Papst (cropped).JPG",
   "licence": "Public domain",
-  "creator": "Unknown authorUnknown author",
-  "pixel_diff": 15.6
+  "creator": "Unknown artist",
+  "pixel_diff": 15.6,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichstätt,_als_Victor_II_Papst_(cropped).JPG"
  },
  "/images/buildings/milan.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/buildings/milan.jpg",
@@ -322,7 +346,8 @@
   "title": "File:Milan Cathedral from Piazza del Duomo.jpg",
   "licence": "CC BY-SA 3.0",
   "creator": "Jiuguang Wang",
-  "pixel_diff": 8.7
+  "pixel_diff": 8.7,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "/images/buildings/westminster.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/buildings/westminster.jpg",
@@ -335,7 +360,8 @@
   "title": "File:Catedral de Westminster, Londres, Inglaterra, 2022-11-23, DD 22-24 HDR.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Diego Delso",
-  "pixel_diff": 5.0
+  "pixel_diff": 5.0,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "/images/codices/sinaiticus.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/codices/sinaiticus.jpg",
@@ -347,8 +373,9 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Sinaiticus_text.jpg",
   "title": "File:Sinaiticus text.jpg",
   "licence": "Public domain",
-  "creator": "",
-  "pixel_diff": 15.9
+  "creator": "Unknown artist",
+  "pixel_diff": 15.9,
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Sinaiticus_text.jpg"
  },
  "/images/relics/manoppello.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/relics/manoppello.jpg",
@@ -361,7 +388,8 @@
   "title": "File:Manoppello volto santo 10.jpg",
   "licence": "CC BY-SA 2.5",
   "creator": "Ra Boe",
-  "pixel_diff": 9.0
+  "pixel_diff": 9.0,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.5"
  },
  "/images/relics/titulus.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/relics/titulus.jpg",
@@ -374,7 +402,8 @@
   "title": "File:Rome Santa Croce in Gerusalemme 2020 P05 Titulus Crucis.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Fallaner",
-  "pixel_diff": 6.0
+  "pixel_diff": 6.0,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "/images/sacred-line/carmel.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/sacred-line/carmel.jpg",
@@ -387,7 +416,8 @@
   "title": "File:Stella Maris Monastery, Haifa.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Dan Palraz",
-  "pixel_diff": 11.1
+  "pixel_diff": 11.1,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "/images/sacred-line/sacra.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/sacred-line/sacra.jpg",
@@ -400,6 +430,7 @@
   "title": "File:Sacra di San Michele - Overview.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Merulana",
-  "pixel_diff": 4.5
+  "pixel_diff": 4.5,
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
