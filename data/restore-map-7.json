@@ -53,7 +53,7 @@
   "licence": "CC0",
   "creator": "Levapk",
   "pixel_diff": 2.9,
-  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
  },
  "/images/saints/st-lawrence.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-lawrence.jpg",
@@ -95,7 +95,23 @@
   "licence": "Public domain",
   "creator": "Unknown artist",
   "pixel_diff": 9.1,
-  "licence_url": "https://commons.wikimedia.org/wiki/File:Augustine_of_Hippo.jpg"
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Augustine_of_Hippo.jpg",
+  "larger_same_work": [
+   {
+    "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/alt/st-augustine-hundred-greatest-men-v3-p104.jpg",
+    "px": "3071x4563",
+    "bytes": 1332802,
+    "note": "Full book page: the same engraving in its oval with the printed frame and page margins. Not mapped; for the owner to choose.",
+    "source": "Internet Archive (Boston Public Library scan)",
+    "source_page": "https://archive.org/details/hundredgreatestm03emer/page/n104/mode/1up",
+    "original_url": "https://archive.org/download/hundredgreatestm03emer/page/n104.jpg",
+    "title": "The Hundred Greatest Men, vol. 3 (1879), Saint Augustine plate",
+    "licence": "Public domain",
+    "licence_url": "https://archive.org/details/hundredgreatestm03emer",
+    "creator": "Unknown artist",
+    "check": "SIFT 117 matches to live picture; checked by eye"
+   }
+  ]
  },
  "/images/galleries/champion.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/galleries/champion.jpg",
@@ -109,7 +125,7 @@
   "licence": "CC BY 4.0",
   "creator": "Jpbri4444",
   "pixel_diff": 12.1,
-  "licence_url": "https://creativecommons.org/licenses/by/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "/images/galleries/places/notre-dame-paris/006.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/galleries/places/notre-dame-paris/006.jpg",
@@ -117,13 +133,13 @@
   "new_px": "4096x3072",
   "bytes": 6246359,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Cath\u00e9drale_Notre-Dame_de_Paris_en_2026_07.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Cathédrale_Notre-Dame_de_Paris_en_2026_07.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Cath%C3%A9drale_Notre-Dame_de_Paris_en_2026_07.jpg",
-  "title": "File:Cath\u00e9drale Notre-Dame de Paris en 2026 07.jpg",
+  "title": "File:Cathédrale Notre-Dame de Paris en 2026 07.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Gargarapalvin",
   "pixel_diff": 14.5,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/jesus-life/04.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/jesus-life/04.jpg",
@@ -193,7 +209,7 @@
   "licence": "CC BY-SA 3.0",
   "creator": "P e z i",
   "pixel_diff": 11.1,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
  },
  "/images/statues/concordia.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/statues/concordia.jpg",
@@ -207,7 +223,7 @@
   "licence": "CC BY-SA 4.0",
   "creator": "Parallelepiped09",
   "pixel_diff": 7.8,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/statues/cristo-rei.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/statues/cristo-rei.jpg",
@@ -221,7 +237,7 @@
   "licence": "CC BY-SA 3.0",
   "creator": "Diego Delso",
   "pixel_diff": 2.8,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
  },
  "/images/signs/chiquinquira.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/chiquinquira.jpg",
@@ -229,13 +245,13 @@
   "new_px": "2048x1512",
   "bytes": 1307717,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Bas\u00edlica_de_Nuestra_Se\u00f1ora_del_Rosario_de_Chiquinquir\u00e1_(1).jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Basílica_de_Nuestra_Señora_del_Rosario_de_Chiquinquirá_(1).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Rosario_de_Chiquinquir%C3%A1_%281%29.jpg",
-  "title": "File:Bas\u00edlica de Nuestra Se\u00f1ora del Rosario de Chiquinquir\u00e1 (1).jpg",
+  "title": "File:Basílica de Nuestra Señora del Rosario de Chiquinquirá (1).jpg",
   "licence": "CC BY-SA 3.0",
   "creator": "Javadumper",
   "pixel_diff": 4.2,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
  },
  "/images/signs/krakow-corpus.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/krakow-corpus.jpg",
@@ -249,7 +265,7 @@
   "licence": "CC BY-SA 4.0",
   "creator": "Bjoertvedt",
   "pixel_diff": 11.6,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/signs/monte-gargano-doors.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/monte-gargano-doors.jpg",
@@ -263,7 +279,7 @@
   "licence": "CC BY-SA 4.0",
   "creator": "Unknown artist",
   "pixel_diff": 5.5,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/signs/san-mauro.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/san-mauro.jpg",
@@ -277,7 +293,7 @@
   "licence": "CC BY-SA 4.0",
   "creator": "Aniello Bizzoco",
   "pixel_diff": 4.2,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/signs/volterra-host.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/signs/volterra-host.jpg",
@@ -291,7 +307,7 @@
   "licence": "CC0",
   "creator": "DimiTalen",
   "pixel_diff": 6.5,
-  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
  },
  "/images/popes/paul-vi.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/paul-vi.jpg",
@@ -303,7 +319,7 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Paul_VI.jpg",
   "title": "File:Paul VI.jpg",
   "licence": "Public domain",
-  "creator": "Linh m\u1ee5c Ph\u1ea1m B\u00e1 \u0110\u01b0\u01a1ng, T\u00f2a gi\u00e1m m\u1ee5c M\u1ef9 Tho",
+  "creator": "Linh mục Phạm Bá Đương, Tòa giám mục Mỹ Tho",
   "pixel_diff": 3.9,
   "licence_url": "https://commons.wikimedia.org/wiki/File:Paul_VI.jpg"
  },
@@ -327,13 +343,13 @@
   "new_px": "881x1134",
   "bytes": 1029882,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichst\u00e4tt,_als_Victor_II_Papst_(cropped).JPG",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichstätt,_als_Victor_II_Papst_(cropped).JPG",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Gebhard_I_Bischof_von_Eichst%C3%A4tt%2C_als_Victor_II_Papst_%28cropped%29.JPG",
-  "title": "File:Gebhard I Bischof von Eichst\u00e4tt, als Victor II Papst (cropped).JPG",
+  "title": "File:Gebhard I Bischof von Eichstätt, als Victor II Papst (cropped).JPG",
   "licence": "Public domain",
   "creator": "Unknown artist",
   "pixel_diff": 15.6,
-  "licence_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichst\u00e4tt,_als_Victor_II_Papst_(cropped).JPG"
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichstätt,_als_Victor_II_Papst_(cropped).JPG"
  },
  "/images/buildings/milan.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/buildings/milan.jpg",
@@ -347,7 +363,7 @@
   "licence": "CC BY-SA 3.0",
   "creator": "Jiuguang Wang",
   "pixel_diff": 8.7,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"
  },
  "/images/buildings/westminster.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/buildings/westminster.jpg",
@@ -361,7 +377,7 @@
   "licence": "CC BY-SA 4.0",
   "creator": "Diego Delso",
   "pixel_diff": 5.0,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/codices/sinaiticus.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/codices/sinaiticus.jpg",
@@ -389,7 +405,7 @@
   "licence": "CC BY-SA 2.5",
   "creator": "Ra Boe",
   "pixel_diff": 9.0,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/2.5"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/"
  },
  "/images/relics/titulus.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/relics/titulus.jpg",
@@ -403,7 +419,7 @@
   "licence": "CC BY-SA 4.0",
   "creator": "Fallaner",
   "pixel_diff": 6.0,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/sacred-line/carmel.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/sacred-line/carmel.jpg",
@@ -417,7 +433,7 @@
   "licence": "CC BY-SA 4.0",
   "creator": "Dan Palraz",
   "pixel_diff": 11.1,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/sacred-line/sacra.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/sacred-line/sacra.jpg",
@@ -431,7 +447,7 @@
   "licence": "CC BY-SA 4.0",
   "creator": "Merulana",
   "pixel_diff": 4.5,
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/"
  },
  "/images/saints/st-brigid.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-brigid.jpg",
@@ -444,7 +460,7 @@
   "title": "File:Cong St. Mary of the Rosary Window St. Brigid Detail St. Brigid holding her Lamp II 2019 09 04.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Andreas F. Borchert",
-  "licence_url": "https://commons.wikimedia.org/wiki/File:Cong_St._Mary_of_the_Rosary_Window_St._Brigid_Detail_St._Brigid_holding_her_Lamp_II_2019_09_04.jpg",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "pixel_diff": 16.0
  }
 }
