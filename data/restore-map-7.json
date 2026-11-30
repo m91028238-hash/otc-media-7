@@ -504,5 +504,19 @@
   "creator": "Unknown artist",
   "licence_url": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg",
   "pixel_diff": 14.3
+ },
+ "/images/saints/st-louis.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-louis.jpg",
+  "old_px": "248x360",
+  "new_px": "849x1234",
+  "bytes": 471146,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Saintlouis_%28cropped%29.jpg",
+  "title": "File:Saintlouis (cropped).jpg",
+  "licence": "Public domain",
+  "creator": "Unknown artist",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg",
+  "pixel_diff": 9.6
  }
 }

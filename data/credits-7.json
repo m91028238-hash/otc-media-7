@@ -243,5 +243,12 @@
   "licence_url": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg",
   "via": "Wikimedia Commons",
   "source_url": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg"
+ },
+ "/images/saints/st-louis.jpg": {
+  "creator": "Unknown artist",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg"
  }
 }
