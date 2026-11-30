@@ -1,0 +1,18 @@
+{
+ "/images/saints/st-catherine-alexandria.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-catherine-alexandria.jpg",
+  "old_px": "277x360",
+  "new_px": "7892x10260",
+  "bytes": 14164858,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Saint_Catherine-Caravaggio_(1598).jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Saint_Catherine-Caravaggio_%281598%29.jpg",
+  "title": "File:Saint Catherine-Caravaggio (1598).jpg",
+  "licence": "Public domain",
+  "creator": "Caravaggio",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Saint_Catherine-Caravaggio_(1598).jpg",
+  "pixel_diff": 24.1,
+  "note": "Same painting (Thyssen), different photograph from the live copy: lighter, halo visible. 124 MiB Thyssen file is over GitHub 100 MB limit.",
+  "status": "Not mapped: same painting, different photograph from the live picture. Waiting for a file matching the live photograph under 100 MB, or the owner."
+ }
+}
