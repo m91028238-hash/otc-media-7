@@ -229,5 +229,12 @@
   "licence_url": "https://commons.wikimedia.org/wiki/File:Saint_Catherine-Caravaggio_(1598).jpg",
   "via": "Wikimedia Commons",
   "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Catherine-Caravaggio_(1598).jpg"
+ },
+ "/images/saints/st-george.jpg": {
+  "creator": "Unknown artist",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Georges_de_Lydda.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Georges_de_Lydda.jpg"
  }
 }
