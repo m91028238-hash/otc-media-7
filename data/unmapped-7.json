@@ -14,5 +14,19 @@
   "pixel_diff": 24.1,
   "note": "Same painting (Thyssen), different photograph from the live copy: lighter, halo visible. 124 MiB Thyssen file is over GitHub 100 MB limit.",
   "status": "Not mapped: same painting, different photograph from the live picture. Waiting for a file matching the live photograph under 100 MB, or the owner."
+ },
+ "/images/saints/st-pius-x-page.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/alt/st-pius-x-loc-bain-2014684853.jpg",
+  "old_px": "287x360",
+  "new_px": "4172x5772",
+  "bytes": 2646227,
+  "source": "Library of Congress (Bain News Service collection), via Wikimedia Commons",
+  "source_page": "https://www.loc.gov/item/2014684853/",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Pope_Pius_X_LCCN2014684853.jpg",
+  "title": "Pope Pius X (Bain News Service)",
+  "licence": "No known restrictions (Library of Congress); Public domain on Commons",
+  "licence_url": "https://www.loc.gov/rr/print/res/274_bain.html",
+  "creator": "Bain News Service",
+  "status": "Not mapped: the same photograph (Bain glass negative) the live picture comes from, but the scan shows the whole plate with black edges and a catalogue number. Mapped file is the same-framing 419x526 copy."
  }
 }

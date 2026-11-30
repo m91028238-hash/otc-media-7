@@ -518,5 +518,19 @@
   "creator": "Unknown artist",
   "licence_url": "https://commons.wikimedia.org/wiki/File:Saintlouis_(cropped).jpg",
   "pixel_diff": 9.6
+ },
+ "/images/saints/st-pius-x-page.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-pius-x-page.jpg",
+  "old_px": "287x360",
+  "new_px": "419x526",
+  "bytes": 55716,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Pope_Pius_X.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Pope_Pius_X.jpg",
+  "title": "File:Pope Pius X.jpg",
+  "licence": "Public domain",
+  "creator": "Bain News Service, publisher",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Pope_Pius_X.jpg",
+  "pixel_diff": 3.9
  }
 }
