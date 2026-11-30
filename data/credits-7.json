@@ -271,5 +271,33 @@
   "licence_url": "https://commons.wikimedia.org/wiki/File:Pope_Clement_VIII_portrait.jpg",
   "via": "Wikimedia Commons",
   "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Clement_VIII_portrait.jpg"
+ },
+ "/images/popes/john-iv.jpg": {
+  "creator": "Thomas Murner",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Murner_History_Cod_Karlsruhe_3117_(crop).jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Murner_History_Cod_Karlsruhe_3117_(crop).jpg"
+ },
+ "/images/popes/nicholas-ii.jpg": {
+  "creator": "Unknown artist",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Robert_Guiscard_claimed_as_a_Duke_(Detail_of_Nicholas_II).jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Guiscard_claimed_as_a_Duke_(Detail_of_Nicholas_II).jpg"
+ },
+ "/images/galleries/places/notre-dame-paris/024.jpg": {
+  "creator": "Мандрівниця",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cathédrale_Notre-Dame_P_08.jpg"
+ },
+ "/images/galleries/places/sagrada/002.jpg": {
+  "creator": "Michielverbeek",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barcelona-Eixample,_aantal_torens_van_Temple_Expiatori_de_la_Sagrada_Família_RI-51-0003813_ontworpen_door_Antoni_Gaudí_RI-51-0003813_IMG_3409_2026-08-29_09.24.jpg"
  }
 }

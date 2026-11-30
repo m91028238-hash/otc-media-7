@@ -560,5 +560,61 @@
   "creator": "Gelindu",
   "licence_url": "https://commons.wikimedia.org/wiki/File:Pope_Clement_VIII_portrait.jpg",
   "pixel_diff": 19.3
+ },
+ "/images/popes/john-iv.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/john-iv.jpg",
+  "old_px": "285x320",
+  "new_px": "968x1088",
+  "bytes": 296962,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Murner_History_Cod_Karlsruhe_3117_(crop).jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Murner_History_Cod_Karlsruhe_3117_%28crop%29.jpg",
+  "title": "File:Murner History Cod Karlsruhe 3117 (crop).jpg",
+  "licence": "Public domain",
+  "creator": "Thomas Murner",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Murner_History_Cod_Karlsruhe_3117_(crop).jpg",
+  "pixel_diff": 16.6
+ },
+ "/images/popes/nicholas-ii.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/nicholas-ii.jpg",
+  "old_px": "239x320",
+  "new_px": "426x570",
+  "bytes": 141126,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Guiscard_claimed_as_a_Duke_(Detail_of_Nicholas_II).jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Robert_Guiscard_claimed_as_a_Duke_%28Detail_of_Nicholas_II%29.jpg",
+  "title": "File:Robert Guiscard claimed as a Duke (Detail of Nicholas II).jpg",
+  "licence": "Public domain",
+  "creator": "Unknown artist",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Robert_Guiscard_claimed_as_a_Duke_(Detail_of_Nicholas_II).jpg",
+  "pixel_diff": 16.5
+ },
+ "/images/galleries/places/notre-dame-paris/024.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/galleries/places/notre-dame-paris/024.jpg",
+  "old_px": "229x320",
+  "new_px": "2268x3160",
+  "bytes": 2434949,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Cath\u00e9drale_Notre-Dame_P_08.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Cath%C3%A9drale_Notre-Dame_P_08.jpg",
+  "title": "File:Cath\u00e9drale Notre-Dame P 08.jpg",
+  "licence": "CC BY-SA 4.0",
+  "creator": "\u041c\u0430\u043d\u0434\u0440\u0456\u0432\u043d\u0438\u0446\u044f",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "pixel_diff": 17.5
+ },
+ "/images/galleries/places/sagrada/002.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/galleries/places/sagrada/002.jpg",
+  "old_px": "193x420",
+  "new_px": "2368x5216",
+  "bytes": 8609789,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Barcelona-Eixample,_aantal_torens_van_Temple_Expiatori_de_la_Sagrada_Fam\u00edlia_RI-51-0003813_ontworpen_door_Antoni_Gaud\u00ed_RI-51-0003813_IMG_3409_2026-08-29_09.24.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Barcelona-Eixample%2C_aantal_torens_van_Temple_Expiatori_de_la_Sagrada_Fam%C3%ADlia_RI-51-0003813_ontworpen_door_Antoni_Gaud%C3%AD_RI-51-0003813_IMG_3409_2026-08-29_09.24.jpg",
+  "title": "File:Barcelona-Eixample, aantal torens van Temple Expiatori de la Sagrada Fam\u00edlia RI-51-0003813 ontworpen door Antoni Gaud\u00ed RI-51-0003813 IMG 3409 2026-08-29 09.24.jpg",
+  "licence": "CC BY-SA 4.0",
+  "creator": "Michielverbeek",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "pixel_diff": 20.5
  }
 }
