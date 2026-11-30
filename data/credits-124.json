@@ -1,0 +1,92 @@
+{
+ "/images/saints/st-christopher.jpg": {
+  "creator": "Hieronymus Bosch",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_-_Saint_Christopher_-_Google_Art_ProjectFXD_(Cropped).jpg"
+ },
+ "/images/saints/st-james.jpg": {
+  "creator": "Peter Paul Rubens",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_St_James_the_Apostle_-_WGA20192.jpg"
+ },
+ "/images/saints/st-john-evangelist.jpg": {
+  "creator": "Peter Paul Rubens",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rubens_apostel_johannes_grt.jpg"
+ },
+ "/images/saints/st-martin-porres.jpg": {
+  "creator": "Levapk",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Martin_de_Porres.jpg"
+ },
+ "/images/saints/st-lawrence.jpg": {
+  "creator": "Fra Angelico",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_St_Lawrence_on_Trial_(detail)_-_WGA00597.jpg"
+ },
+ "/images/saints/st-stephen.jpg": {
+  "creator": "Carlo Crivelli",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint_Stephen_(Carlo_Crivelli).jpg"
+ },
+ "/images/saints/st-augustine.jpg": {
+  "creator": "Unknown engraver, from The Hundred Greatest Men (D. Appleton & Company, New York, 1885)",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Augustine_of_Hippo.jpg"
+ },
+ "/images/galleries/champion.jpg": {
+  "creator": "Jpbri4444",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_National_Shrine_of_Our_Lady_of_Champion.jpg"
+ },
+ "/images/galleries/places/notre-dame-paris/006.jpg": {
+  "creator": "Gargarapalvin",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cathédrale_Notre-Dame_de_Paris_en_2026_07.jpg"
+ },
+ "/images/jesus-life/04.jpg": {
+  "creator": "Giotto",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-19-_-_Presentation_at_the_Temple.jpg"
+ },
+ "/images/jesus-life/02.jpg": {
+  "creator": "Giotto",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-16-_-_Visitation.jpg"
+ },
+ "/images/jesus-life/12.jpg": {
+  "creator": "Giotto",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Giotto_-_Scrovegni_-_-26-_-_Entry_into_Jerusalem.jpg"
+ },
+ "/images/jesus-life/14.jpg": {
+  "creator": "El Greco",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Agony_in_the_Garden_-_WGA10484.jpg"
+ },
+ "/images/statues/sacre-coeur-silver.jpg": {
+  "creator": "P e z i",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sacre_Coeur_cor_Jesu-DSC_1455w.jpg"
+ },
+ "/images/statues/concordia.jpg": {
+  "creator": "Parallelepiped09",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cristo_de_la_Concordia,_Cbba.jpg"
+ },
+ "/images/statues/cristo-rei.jpg": {
+  "creator": "Diego Delso",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cristo_Rei,_Lisboa,_Portugal,_2012-05-12,_DD_02.JPG"
+ },
+ "/images/signs/chiquinquira.jpg": {
+  "creator": "Javadumper",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Basílica_de_Nuestra_Señora_del_Rosario_de_Chiquinquirá_(1).jpg"
+ },
+ "/images/signs/krakow-corpus.jpg": {
+  "creator": "Bjoertvedt",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krakow_-_Kazimierz_IMG_7507_Basilica_Corpus_Christi.jpg"
+ }
+}
