@@ -133,9 +133,9 @@
   "new_px": "4096x3072",
   "bytes": 6246359,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Cathédrale_Notre-Dame_de_Paris_en_2026_07.jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Cath\u00e9drale_Notre-Dame_de_Paris_en_2026_07.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Cath%C3%A9drale_Notre-Dame_de_Paris_en_2026_07.jpg",
-  "title": "File:Cathédrale Notre-Dame de Paris en 2026 07.jpg",
+  "title": "File:Cath\u00e9drale Notre-Dame de Paris en 2026 07.jpg",
   "licence": "CC BY-SA 4.0",
   "creator": "Gargarapalvin",
   "pixel_diff": 14.5,
@@ -245,9 +245,9 @@
   "new_px": "2048x1512",
   "bytes": 1307717,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Basílica_de_Nuestra_Señora_del_Rosario_de_Chiquinquirá_(1).jpg",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Bas\u00edlica_de_Nuestra_Se\u00f1ora_del_Rosario_de_Chiquinquir\u00e1_(1).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Rosario_de_Chiquinquir%C3%A1_%281%29.jpg",
-  "title": "File:Basílica de Nuestra Señora del Rosario de Chiquinquirá (1).jpg",
+  "title": "File:Bas\u00edlica de Nuestra Se\u00f1ora del Rosario de Chiquinquir\u00e1 (1).jpg",
   "licence": "CC BY-SA 3.0",
   "creator": "Javadumper",
   "pixel_diff": 4.2,
@@ -319,7 +319,7 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Paul_VI.jpg",
   "title": "File:Paul VI.jpg",
   "licence": "Public domain",
-  "creator": "Linh mục Phạm Bá Đương, Tòa giám mục Mỹ Tho",
+  "creator": "Linh m\u1ee5c Ph\u1ea1m B\u00e1 \u0110\u01b0\u01a1ng, T\u00f2a gi\u00e1m m\u1ee5c M\u1ef9 Tho",
   "pixel_diff": 3.9,
   "licence_url": "https://commons.wikimedia.org/wiki/File:Paul_VI.jpg"
  },
@@ -343,13 +343,13 @@
   "new_px": "881x1134",
   "bytes": 1029882,
   "source": "Wikimedia Commons",
-  "source_page": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichstätt,_als_Victor_II_Papst_(cropped).JPG",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichst\u00e4tt,_als_Victor_II_Papst_(cropped).JPG",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Gebhard_I_Bischof_von_Eichst%C3%A4tt%2C_als_Victor_II_Papst_%28cropped%29.JPG",
-  "title": "File:Gebhard I Bischof von Eichstätt, als Victor II Papst (cropped).JPG",
+  "title": "File:Gebhard I Bischof von Eichst\u00e4tt, als Victor II Papst (cropped).JPG",
   "licence": "Public domain",
   "creator": "Unknown artist",
   "pixel_diff": 15.6,
-  "licence_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichstätt,_als_Victor_II_Papst_(cropped).JPG"
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichst\u00e4tt,_als_Victor_II_Papst_(cropped).JPG"
  },
  "/images/buildings/milan.jpg": {
   "url": "https://m91028238-hash.github.io/otc-media-7/images/buildings/milan.jpg",
@@ -490,5 +490,19 @@
   "creator": "Andreas F. Borchert",
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "pixel_diff": 14.7
+ },
+ "/images/saints/st-basil.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/st-basil.jpg",
+  "old_px": "235x320",
+  "new_px": "350x478",
+  "bytes": 252290,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Basil_of_Caesarea.jpg",
+  "title": "File:Basil of Caesarea.jpg",
+  "licence": "Public domain",
+  "creator": "Unknown artist",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg",
+  "pixel_diff": 14.3
  }
 }
