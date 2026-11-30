@@ -257,5 +257,19 @@
   "licence_url": "https://commons.wikimedia.org/wiki/File:Pope_Pius_X.jpg",
   "via": "Wikimedia Commons",
   "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Pius_X.jpg"
+ },
+ "/images/popes/celestine-ii.jpg": {
+  "creator": "Andrewrabbott",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Celestine,_St_William_and_an_unidentified_Prelate,_East_Window,_York_Minster.jpg"
+ },
+ "/images/popes/clement-viii.jpg": {
+  "creator": "Gelindu",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Pope_Clement_VIII_portrait.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pope_Clement_VIII_portrait.jpg"
  }
 }

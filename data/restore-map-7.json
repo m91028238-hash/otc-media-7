@@ -532,5 +532,33 @@
   "creator": "Bain News Service, publisher",
   "licence_url": "https://commons.wikimedia.org/wiki/File:Pope_Pius_X.jpg",
   "pixel_diff": 3.9
+ },
+ "/images/popes/celestine-ii.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/celestine-ii.jpg",
+  "old_px": "320x319",
+  "new_px": "2749x2745",
+  "bytes": 2777054,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Pope_Celestine,_St_William_and_an_unidentified_Prelate,_East_Window,_York_Minster.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Pope_Celestine%2C_St_William_and_an_unidentified_Prelate%2C_East_Window%2C_York_Minster.jpg",
+  "title": "File:Pope Celestine, St William and an unidentified Prelate, East Window, York Minster.jpg",
+  "licence": "CC BY-SA 4.0",
+  "creator": "Andrewrabbott",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "pixel_diff": 17.7
+ },
+ "/images/popes/clement-viii.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/clement-viii.jpg",
+  "old_px": "264x360",
+  "new_px": "800x1089",
+  "bytes": 298412,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Pope_Clement_VIII_portrait.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pope_Clement_VIII_portrait.jpg",
+  "title": "File:Pope Clement VIII portrait.jpg",
+  "licence": "Public domain",
+  "creator": "Gelindu",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Pope_Clement_VIII_portrait.jpg",
+  "pixel_diff": 19.3
  }
 }
