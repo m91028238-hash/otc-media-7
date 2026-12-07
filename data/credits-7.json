@@ -60,7 +60,7 @@
   "licence": "CC BY-SA 4.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "via": "Wikimedia Commons",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Cathédrale_Notre-Dame_de_Paris_en_2026_07.jpg"
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cath\u00e9drale_Notre-Dame_de_Paris_en_2026_07.jpg"
  },
  "/images/jesus-life/04.jpg": {
   "creator": "Giotto",
@@ -116,7 +116,7 @@
   "licence": "CC BY-SA 3.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "via": "Wikimedia Commons",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Basílica_de_Nuestra_Señora_del_Rosario_de_Chiquinquirá_(1).jpg"
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bas\u00edlica_de_Nuestra_Se\u00f1ora_del_Rosario_de_Chiquinquir\u00e1_(1).jpg"
  },
  "/images/signs/krakow-corpus.jpg": {
   "creator": "Bjoertvedt",
@@ -147,7 +147,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Bell_tower_of_the_church_of_San_Francesco,_Volterra,_2003.jpg"
  },
  "/images/popes/paul-vi.jpg": {
-  "creator": "Linh mục Phạm Bá Đương, Tòa giám mục Mỹ Tho",
+  "creator": "Linh m\u1ee5c Ph\u1ea1m B\u00e1 \u0110\u01b0\u01a1ng, T\u00f2a gi\u00e1m m\u1ee5c M\u1ef9 Tho",
   "licence": "Public domain",
   "licence_url": "https://commons.wikimedia.org/wiki/File:Paul_VI.jpg",
   "via": "Wikimedia Commons",
@@ -163,9 +163,9 @@
  "/images/popes/victor-ii.jpg": {
   "creator": "Unknown artist",
   "licence": "Public domain",
-  "licence_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichstätt,_als_Victor_II_Papst_(cropped).JPG",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichst\u00e4tt,_als_Victor_II_Papst_(cropped).JPG",
   "via": "Wikimedia Commons",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichstätt,_als_Victor_II_Papst_(cropped).JPG"
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gebhard_I_Bischof_von_Eichst\u00e4tt,_als_Victor_II_Papst_(cropped).JPG"
  },
  "/images/buildings/milan.jpg": {
   "creator": "Jiuguang Wang",
@@ -287,17 +287,234 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Guiscard_claimed_as_a_Duke_(Detail_of_Nicholas_II).jpg"
  },
  "/images/galleries/places/notre-dame-paris/024.jpg": {
-  "creator": "Мандрівниця",
+  "creator": "\u041c\u0430\u043d\u0434\u0440\u0456\u0432\u043d\u0438\u0446\u044f",
   "licence": "CC BY-SA 4.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "via": "Wikimedia Commons",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Cathédrale_Notre-Dame_P_08.jpg"
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cath\u00e9drale_Notre-Dame_P_08.jpg"
  },
  "/images/galleries/places/sagrada/002.jpg": {
   "creator": "Michielverbeek",
   "licence": "CC BY-SA 4.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "via": "Wikimedia Commons",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Barcelona-Eixample,_aantal_torens_van_Temple_Expiatori_de_la_Sagrada_Família_RI-51-0003813_ontworpen_door_Antoni_Gaudí_RI-51-0003813_IMG_3409_2026-08-29_09.24.jpg"
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barcelona-Eixample,_aantal_torens_van_Temple_Expiatori_de_la_Sagrada_Fam\u00edlia_RI-51-0003813_ontworpen_door_Antoni_Gaud\u00ed_RI-51-0003813_IMG_3409_2026-08-29_09.24.jpg"
+ },
+ "/images/signs/volto-santo.jpg": {
+  "creator": "Sailko, edited by MenkinAlRire",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Volto_santo_di_lucca,_780-820_dc_ca._(dopo_il_restauro_del_2025),_03-266.jpg"
+ },
+ "/images/pilgrimages/garabandal.jpg": {
+  "creator": "MottaW",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:M-iglesia-se-san-sebastian-ss-de-garabandal-marzo-2024-b.jpg"
+ },
+ "/images/world-art/korea/09-saenamteo-shrine.jpg": {
+  "creator": "Craig Rohn",
+  "licence": "CC BY-SA 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Saenamteo_shrine_Seoul.jpeg"
+ },
+ "/images/world-art/korea/02-myeongdong-cathedral.jpg": {
+  "creator": "LMP 2001",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_facade_2024-03-18.jpg"
+ },
+ "/images/world-art/korea/03-yakhyeon-church.jpg": {
+  "creator": "Liturgy",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Yakhyeon_Catholic_Church_01.png"
+ },
+ "/images/world-art/korea/05-jeondong-cathedral.jpg": {
+  "creator": "Mobius6",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jeondong_Catholic_Cathedral_20230408_001.jpg"
+ },
+ "/images/world-art/korea/06-daegu-cathedral-old.jpg": {
+  "creator": "Paris Foreign Missions Society",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Cath\u00e9drale_de_Taikou.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cath\u00e9drale_de_Taikou.jpg"
+ },
+ "/images/world-art/korea/07-dapdong-cathedral.jpg": {
+  "creator": "Lawinc82",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dapdong_cathedral_1.JPG"
+ },
+ "/images/world-art/korea/08-dapdong-interior.jpg": {
+  "creator": "Dalgial",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dapdong_cathedral_10.JPG"
+ },
+ "/images/world-art/korea/11-chuncheon-cathedral.jpg": {
+  "creator": "Jjw",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jukrimdong_Cathedral_2020801_003.jpg"
+ },
+ "/images/world-art/united-kingdom/01-wilton-diptych.jpg": {
+  "creator": "Unknown artist",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Wilton_diptych.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wilton_diptych.jpg"
+ },
+ "/images/world-art/united-kingdom/02-lindisfarne-matthew.jpg": {
+  "creator": "Eadfrith of Lindisfarne (presumed)",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg"
+ },
+ "/images/world-art/ireland/04-cross-of-cong.jpg": {
+  "creator": "Bazonka",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cross_of_Cong.JPG"
+ },
+ "/images/world-art/france/01-fouquet-madonna.jpg": {
+  "creator": "Jean Fouquet",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:La_Vierge_et_l'Enfant_entour\u00e9s_d'anges.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:La_Vierge_et_l'Enfant_entour\u00e9s_d'anges.jpg"
+ },
+ "/images/world-art/france/02-quarton-coronation.jpg": {
+  "creator": "Enguerrand Quarton",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Enguerrand_QUARTON_-_Le_couronnement_de_la_Vierge_-_1454_-_Mus\u00e9e_Pierre-de-Luxembourg_(Villeneuve-l\u00e8s-Avignon).jpg"
+ },
+ "/images/world-art/france/03-avignon-pieta.jpg": {
+  "creator": "Enguerrand Quarton",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:F0082_Louvre_Piet\u00e0_de_Villeneuve-l\u00e8s-Avignon_RF_1569_rwk.jpg"
+ },
+ "/images/world-art/italy/01-giotto-ognissanti.jpg": {
+  "creator": "Giotto",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Madonna_di_Ognissanti_by_Giotto.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Madonna_di_Ognissanti_by_Giotto.jpg"
+ },
+ "/images/world-art/italy/04-angelico-annunciation.jpg": {
+  "creator": "Unknown artist",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_Annunciation.jpg"
+ },
+ "/images/world-art/italy/05-berlinghieri-francis.jpg": {
+  "creator": "original by Sailko",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bonaventura_Berlinghieri,_San_Francesco_e_storie_della_sua_vita,_1235,_01b.jpg"
+ },
+ "/images/world-art/spain/01-montserrat-chapel.jpg": {
+  "creator": "Didier Descouens",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Interior_-_Chapel_of_Our_Lady_of_Montserrat.jpg"
+ },
+ "/images/world-art/portugal/01-saint-vincent-panels.jpg": {
+  "creator": "Dguendel",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lisbon,_Museum_Nacional_de_Arte_Antiga,_Nuno_Gon\u00e7alves,_Saint_Vincent_Panels-1.JPG"
+ },
+ "/images/world-art/germany/02-isenheim-crucifixion.jpg": {
+  "creator": "joergens.mi derivative work: Hic et nunc",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Isenheimer_Altar_(Colmar)_jm01221_(retouched).jpg"
+ },
+ "/images/world-art/germany/03-riemenschneider-bamberg.jpg": {
+  "creator": "Reinhold M\u00f6ller Ermell",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_Riemenschneider_altar-20260906-RM-163543.jpg"
+ },
+ "/images/world-art/poland/01-wroclaw-black-madonna.jpg": {
+  "creator": "Pudelek (Marcin Szala)",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Black_Madonna_from_Wroc\u0142aw_(Breslau)_-_bg.jpg"
+ },
+ "/images/world-art/poland/02-veit-stoss-krakow.jpg": {
+  "creator": "Gerd Eichmann",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Krakau-Marienkirche-Veit_Stoss-Altar-02-Festtagsseite-2014-gje.jpg"
+ },
+ "/images/world-art/austria/02-pacher-wolfgang.jpg": {
+  "creator": "Uoaei1",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:St._Wolfgang_kath._Pfarrkirche_Pacher-Altar_Sonntagsseite_01.jpg"
+ },
+ "/images/world-art/austria/01-verdun-altar.jpg": {
+  "creator": "C.Stadler/Bwag",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Klosterneuburg_-_Stift,_Verduner_Altar_(1).JPG"
+ },
+ "/images/world-art/hungary/01-anjou-francis.jpg": {
+  "creator": "Unknown artist",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Manuscript_Leaf_with_Scenes_from_the_Life_of_Saint_Francis_of_Assisi_MET_DT3784.jpg"
+ },
+ "/images/world-art/croatia/01-trsat.jpg": {
+  "creator": "Berthold Werner",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Croatia_Trsat_Church_of_Our_Lady_BW_2014-10-14_12-13-04.jpg"
+ },
+ "/images/world-art/greece/02-daphni-pantocrator.jpg": {
+  "creator": "Unknown artist",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Christ_Pantocrator_Daphni_Monastery.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Pantocrator_Daphni_Monastery.jpg"
+ },
+ "/images/world-art/russia/02-rublev-trinity.jpg": {
+  "creator": "Andrei Rublev",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Andrej_Rubl\u00ebv_-_Holy_Trinity_-_WGA20456.jpg",
+  "via": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Andrej_Rubl\u00ebv_-_Holy_Trinity_-_WGA20456.jpg"
  }
 }
