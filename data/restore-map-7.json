@@ -1387,5 +1387,60 @@
   "licence": "CC BY-SA 3.0",
   "creator": "U2em",
   "licence_url": "https://commons.wikimedia.org/wiki/File:Jungnim-dong_Yakhyeon_Catholic_church_Inside.JPG"
+ },
+ "/images/pilgrimages/padre-pio.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/pilgrimages/padre-pio.jpg",
+  "old_px": "388x483",
+  "new_px": "1200x1494",
+  "bytes": 209333,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Padre_Pio_portraitFXD.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Padre_Pio_portraitFXD.jpg",
+  "title": "File:Padre Pio portraitFXD.jpg",
+  "licence": "Public domain",
+  "creator": "File:Padre Pio portrait.jpg: The original uploader was Manfredonia at Italian Wikipedia.\nderivative ",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Padre_Pio_portraitFXD.jpg"
+ },
+ "/images/signs/padre-pio.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/pilgrimages/padre-pio.jpg",
+  "old_px": "388x483",
+  "new_px": "1200x1494",
+  "bytes": 209333,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Padre_Pio_portraitFXD.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Padre_Pio_portraitFXD.jpg",
+  "title": "File:Padre Pio portraitFXD.jpg",
+  "licence": "Public domain",
+  "creator": "File:Padre Pio portrait.jpg: The original uploader was Manfredonia at Italian Wikipedia.\nderivative ",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Padre_Pio_portraitFXD.jpg"
+ },
+ "/images/popes/gregory-xiii.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/popes/gregory-xiii.jpg",
+  "old_px": "501x600",
+  "new_px": "1689x2026",
+  "bytes": 810111,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg",
+  "title": "File:Lavinia Fontana - Portrait of Pope Gregory XIII.jpg",
+  "licence": "Public domain",
+  "creator": "Lavinia Fontana",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg"
+ },
+ "/images/maps/guadalupe.jpg": {
+  "url": "https://m91028238-hash.github.io/otc-media-7/images/saints/our-lady.jpg",
+  "old_px": "788x1226",
+  "new_px": "3168x4752",
+  "bytes": 9531677,
+  "source": "Wikimedia Commons",
+  "source_page": "https://commons.wikimedia.org/wiki/File:1531_Nuestra_Se\u00f1ora_de_Guadalupe_anagoria.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/1531_Nuestra_Se%C3%B1ora_de_Guadalupe_anagoria.jpg",
+  "title": "File:1531 Nuestra Se\u00f1ora de Guadalupe anagoria.jpg",
+  "licence": "Public domain",
+  "creator": "God (1531 presented by Juan Diego)",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:1531_Nuestra_Se\u00f1ora_de_Guadalupe_anagoria.jpg",
+  "display_url": "https://m91028238-hash.github.io/otc-media-7/images-display/saints/our-lady.jpg",
+  "display_px": "1920x2880",
+  "display_bytes": 1400223
  }
 }
